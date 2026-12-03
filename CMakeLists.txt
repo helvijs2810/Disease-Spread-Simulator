@@ -3,4 +3,4 @@ project(Disease_Spread_Simulator C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(Disease_Spread_Simulator main.c)
+add_executable(Disease_Spread_Simulator main_serial.c)
